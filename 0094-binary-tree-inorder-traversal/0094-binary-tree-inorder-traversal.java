@@ -16,17 +16,13 @@
 class Solution {
     public List<Integer> inorderTraversal(TreeNode root) {
         List<Integer> list=new ArrayList<>();
-         dfsin(list,root);
-         return list;
-        
+           Inorder(root,list);
+        return list;
     }
-    private void dfsin(List<Integer> list,TreeNode node){
-        if(node==null)return;
-        dfsin(list,node.left);
-        list.add(node.val);
-        dfsin(list,node.right);
-
-
-
+    void Inorder(TreeNode root,List<Integer> list){
+        if(root==null)return;
+        Inorder(root.left,list);
+        list.add(root.val);
+        Inorder(root.right,list);
     }
 }
