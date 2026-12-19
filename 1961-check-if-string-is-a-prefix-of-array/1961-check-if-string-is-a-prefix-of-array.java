@@ -3,7 +3,7 @@ class Solution {
         StringBuilder b=new StringBuilder();
         for(var i:words){
             b.append(i);
-            if(s.equals(b+""))return true;
+            if((b+"").equals(s))return true;
         }
         return false;
         
