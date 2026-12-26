@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0048-rotate-image](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/0048-rotate-image) |
 | [0088-merge-sorted-array](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/0088-merge-sorted-array) |
 | [0118-pascals-triangle](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/0118-pascals-triangle) |
@@ -622,6 +623,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/0039-combination-sum) |
 | [0040-combination-sum-ii](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/0040-combination-sum-ii) |
+| [0046-permutations](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/0046-permutations) |
 | [0797-all-paths-from-source-to-target](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/0797-all-paths-from-source-to-target) |
 | [1863-sum-of-all-subset-xor-totals](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/1863-sum-of-all-subset-xor-totals) |
 | [1980-find-unique-binary-string](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/1980-find-unique-binary-string) |
