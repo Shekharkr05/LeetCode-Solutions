@@ -232,6 +232,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3775-reverse-words-with-same-vowel-count](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3775-reverse-words-with-same-vowel-count) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 | [4030-check-ascii-palindromic](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/4030-check-ascii-palindromic) |
 ## Simulation
 |  |
@@ -502,6 +503,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3731-find-missing-elements](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3731-find-missing-elements) |
 | [3842-toggle-light-bulbs](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Merge Sort
 |  |
@@ -606,6 +608,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3884-first-matching-character-from-both-ends](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
 | [3941-password-strength](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3941-password-strength) |
+| [3992-rearrange-string-to-avoid-character-pair](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 | [4030-check-ascii-palindromic](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/4030-check-ascii-palindromic) |
 ## Hash Table
 |  |
