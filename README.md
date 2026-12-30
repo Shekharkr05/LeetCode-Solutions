@@ -126,6 +126,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3875-construct-uniform-parity-array-i](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3898-find-the-degree-of-each-vertex](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3898-find-the-degree-of-each-vertex) |
 | [3917-count-indices-with-opposite-parity](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3917-count-indices-with-opposite-parity) |
+| [3921-score-validator](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3925-concatenate-array-with-reverse) |
 | [4020-elevator-requests-i](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/4020-elevator-requests-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3842-toggle-light-bulbs](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3842-toggle-light-bulbs) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3894-traffic-signal-color](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
+| [3921-score-validator](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3921-score-validator) |
 | [3925-concatenate-array-with-reverse](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3925-concatenate-array-with-reverse) |
 | [4020-elevator-requests-i](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/4020-elevator-requests-i) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -611,6 +613,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3849-maximum-bitwise-xor-after-rearrangement](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3849-maximum-bitwise-xor-after-rearrangement) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3894-traffic-signal-color) |
+| [3921-score-validator](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3921-score-validator) |
 | [3941-password-strength](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3941-password-strength) |
 | [3992-rearrange-string-to-avoid-character-pair](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/3992-rearrange-string-to-avoid-character-pair) |
 | [4030-check-ascii-palindromic](https://github.com/Shekharkr05/LeetCode-Solutions/tree/master/4030-check-ascii-palindromic) |
